@@ -1,0 +1,7 @@
+{
+  "id": "vesper",
+  "version": "1.0.0",
+  "harness": "https://github.com/Alartist40/mazzaroth-harness",
+  "entry": "src/VesperWorkspace.tsx",
+  "updated": "2026-12-09"
+}
